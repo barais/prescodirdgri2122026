@@ -20,7 +20,6 @@ highlighter: shiki
 mdc: true
 pdf: true
 export: true
-comark: true
 download: true
 transition: slide-left
 # enable Comark Syntax: https://comark.dev/syntax/markdown
