@@ -54,7 +54,7 @@ layout: center
 4. **Une trajectoire pour l'ESR** — de RAGaRenn à la fédération ILaaS
      -  Le principe:  votre harnais, vos outils, vos données chez vous, le cerveau dans un cloud souverain
 6. **Une seconde démo** — la review d'un article de recherche *(live)*
-7. **Ce que ça change** pour l'Université
+7. **Ce que ça change** pour l'ESR
 
 <!-- Notes : Annoncer qu'on garde la partie technique brève et qu'on se concentre sur le sens. -->
 
@@ -763,7 +763,7 @@ Demain, « faire sa présentation » ou « relire un papier » se fera ainsi : <
 layout: center
 ---
 
-# 6. Ce que ça change pour l'Université
+# 6. Ce que ça change pour l'ESR
 
 <div class="grid grid-cols-2 gap-4 text-sm mt-4">
   <div Uenclass="border-l-4 border-blue-500 pl-3">
