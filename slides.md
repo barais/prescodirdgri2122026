@@ -488,6 +488,7 @@ p {
 
 ---
 layout: default
+zoom: 0.98
 ---
 
 
