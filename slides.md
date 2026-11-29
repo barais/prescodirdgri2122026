@@ -65,7 +65,7 @@ image: /img/olivierbarais.png
 
 # Olivier Barais
 
-**Prof. @Univ. Rennes — IRISA**  [🌐](https://olivier.barais.fr)
+**Prof. @Univ. Rennes — IRISA/INRIA**  [🌐](https://olivier.barais.fr)
 
 
 ## Mes domaines d'expertise
