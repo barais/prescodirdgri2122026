@@ -634,7 +634,7 @@ layout: two-cols
 # 4. Evolution des modèles ouverts
 
 
-![](./img/d7.png)
+![](/img/d7.png)
 
 ---
 layout: section
@@ -771,7 +771,7 @@ Le meilleur des deux mondes : des outils familiers et soignés, adossés à des 
 ## 6. Où en est on ?
 
 
-![](./img/d16.png)
+![](/img/d16.png)
 
 
 ---
