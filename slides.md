@@ -226,7 +226,7 @@ Un couteau suisse protéiforme pour le traitement textuel :
 </v-clicks>
 
 ::right::
-<div class="ml-6 p-4 rounded-lg bg-gray-100 dark:bg-gray-800 border-l-4 border-amber-500">
+<div v-click class="ml-6 p-4 rounded-lg bg-gray-100 dark:bg-gray-800 border-l-4 border-amber-500">
   <div class="font-bold text-amber-600">Le piège de la posture</div>
   <p class="text-sm mt-2">
     <i>« Bottes de 7 lieues si on comprend ce qu'on fait, déconnecteur de cerveau sinon. »</i>
@@ -489,7 +489,7 @@ p {
 
 ---
 layout: default
-zoom: 0.98
+zoom: 0.95
 ---
 
 
@@ -510,7 +510,6 @@ zoom: 0.98
 
 <div class="mt-6 text-center text-sm text-gray-500">
   <div class="font-medium text-teal-600">En une phrase : <i>un agent = un LLM sous contrôle, une mémoire, des outils — et un harnais qui rend l'ensemble fiable.</i></div>
-  <div class="mt-2 text-xs text-gray-400">👉 Module 4 à suivre : les 4 patrons de conception agentiques.</div>
 </div>
 
 ----
