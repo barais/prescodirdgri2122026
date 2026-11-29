@@ -623,7 +623,7 @@ layout: two-cols
 
 <br/>
 
-✓ Confidentialité maîtrisée — on n'expose jamais tout, seulement le strict nécessaire.
+✓ Confidentialité un peu mieux maîtrisée — on n'expose jamais tout, seulement le strict nécessaire. Mais beaucoup d'autres risques ...
 
 </div>
 
