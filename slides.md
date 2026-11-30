@@ -310,7 +310,7 @@ layout: two-cols-header
 
 # 2.2. Le Cerveau : Le LLM comme moteur cognitif
 
-Dans l'agent, le LLM n'est pas utilisé pour sa "culture", mais comme **machine à états sémantique**.
+Dans l'agent, le LLM n'est pas utilisé pour sa "culture", mais comme **orchestrateur**.
 
 ::left::
 ### Ses responsabilités :
@@ -891,5 +891,12 @@ layout: center
 <div class="mt-8 text-xl font-bold">
 Merci — place à vos questions.
 </div>
+<div v-click class="mt-8 text-sm font-bold">
+
+[Et si on allait plus loin ...](https://olivier.barais.fr/agentic.module0)
+
+
+</div>
+
 
 <!-- Notes : Ouverture. Si la rectrice le souhaite, proposer un atelier de prise en main pour ses équipes. -->
