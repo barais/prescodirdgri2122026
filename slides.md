@@ -47,9 +47,9 @@ layout: center
 ---
 
 # Au programme
-0. **Disclamer** 
+0. **Disclaimer** 
 1. **Le constat** — un métier qui évolue vite
-2. **Quelques rappels sur l'agentique**  — L’IA arrête de répondre. Elle agit, calcule, fabrique des hypothèses, des plans d'expériences ...
+2. **Quelques rappels sur l'agentique**  — L’IA arrête de "*simplement répondre*". Elle agit, calcule, fabrique des hypothèses, des plans d'expériences ...
 3. **Une première démo**
 4. **Une trajectoire pour l'ESR** — de RAGaRenn à la fédération ILaaS
      -  Le principe:  votre harnais, vos outils, vos données chez vous, le cerveau dans un cloud souverain
@@ -424,12 +424,93 @@ li {
 </style>
 
 
+---
+layout: default
+zoom: 0.98
+---
+
+# 2.5. Les Skills (Agent Skills) : la mémoire procédurale
+
+Les Skills ne connectent pas un agent à des outils : ils lui apprennent **comment faire son travail**. Lancés par Anthropic en octobre 2025, publiés en **standard ouvert le 18 déc. 2025** (agentskills.io), aujourd'hui supportés par **40+ produits** (Claude Code, Copilot, pi.dev, Opencode, Hermes, VS Code, Codex, Cursor, Gemini CLI…).
+
+<div class="grid grid-cols-2 gap-6 mt-4 text-xs">
+
+<div class="p-4 border rounded-xl bg-gray-50 dark:bg-gray-800">
+
+### Principe
+
+- Un **Skill = un dossier** contenant un fichier **`SKILL.md`** (frontmatter YAML `name` + `description`, puis des instructions Markdown) + scripts, références et assets optionnels.
+- **Chargement progressif :** au démarrage, l'agent ne charge que le **frontmatter** (≈ 100 tokens par Skill). Les instructions complètes ne sont lues que **si la demande de l'utilisateur « matche » la description**.
+- ➜ On peut installer des dizaines de Skills **à coût de contexte quasi nul**.
+
+### Où les ranger
+- `.claude/skills/`, `.github/skills/`, `.agents/skills/`
+- Commités dans le repo git → **partage d'équipe immédiat, versionnés**.
+
+</div>
+
+<div class="p-1 border-1 border-sky-500 rounded-xl bg-sky-50 dark:bg-sky-950">
+
+### La différence avec MCP (à retenir)
+
+<table class="text-xs w-full">
+  <thead>
+    <tr class="border-b">
+      <th class="text-left py-1">Primitive</th>
+      <th class="text-left py-1">Rôle</th>
+      <th class="text-left py-1">Coût de contexte</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="border-b">
+      <td class="py-1 font-bold">Skills</td>
+      <td class="py-1">Savoir-faire procédural (comment faire)</td>
+      <td class="py-1">≈ 0 token au repos, chargé à la demande</td>
+    </tr>
+    <tr class="border-b">
+      <td class="py-1 font-bold">MCP</td>
+      <td class="py-1">Connectivité externe (outils, données, APIs)</td>
+      <td class="py-1">Lourd : ~55k tokens pour 5 serveurs / 58 outils (avant <i>tool search</i> −85 %)</td>
+    </tr>
+    <tr>
+      <td class="py-1 font-bold">CLAUDE.md</td>
+      <td class="py-1">Contexte permanent (chargé à chaque session)</td>
+      <td class="py-1">Toujours chargé → à garder court</td>
+    </tr>
+  </tbody>
+</table>
+
+### Ils se composent
+Un Skill peut <b>pilotater un serveur MCP</b> : définir quels outils appeler, dans quel ordre et avec quelles vérifications intercalées (référence par nom complet, ex. `BigQuery:bigquery_schema`).
+
+</div>
+
+</div>
+
+
+<style>
+h3 {
+  font-size:1.4em;
+}
+p{
+  margin-top:0em;
+  margin-bottom:0em;
+  font-size:0.85em;
+}
+td {
+  padding-top:0.5em;
+  padding-bottom:0.5em;
+}
+  </style>
+
+
+
 
 ---
 layout: default
 ---
 
-# 2.5. Le Harnais (Harness) : L'armure de l'agent
+# 2.6. Le Harnais (Harness) : L'armure de l'agent
 
 <div class="text-teal-600 font-semibold mb-1">
   « On ne lâche jamais un LLM nu dans la nature : on l'enferme dans un harnais logiciel strict. »
@@ -493,7 +574,7 @@ zoom: 0.95
 ---
 
 
-# 2.6. Synthèse du Vocabulaire Agentique
+# 2.7. Synthèse du Vocabulaire Agentique
 
 <div class="p-5 bg-teal-50 dark:bg-teal-950 border border-teal-500 rounded-xl space-y-3">
   <div class="font-bold text-teal-600 text-lg">L'anatomie complète d'un Agent :</div>
@@ -514,7 +595,7 @@ zoom: 0.95
 
 ----
 
-# 3. 🎬 Démo live & en route vers la stratégie nationale
+# 3. 🎬 Démo live <span v-click>& en route vers la stratégie nationale</span>
 
 <div class="grid grid-cols-2 gap-4 text-sm mt-4">
 
@@ -529,7 +610,7 @@ zoom: 0.95
   <div class="mt-3 text-xs opacity-70">→ Le même dispositif produit des artefacts très différents : seule la <b>compétence</b> ou les <b>outils</b> à disposition de l'agent changent.</div>
 </div>
 
-<div class="border-t-4 border-blue-500 rounded-lg p-4 shadow-sm">
+<div  v-click class="border-t-4 border-blue-500 rounded-lg p-4 shadow-sm">
   <div class="font-bold text-blue-700 mb-2">Quel trajectoire pour l'ESR</div>
   <ul class="space-y-1.5">
     <li>Vers une infrastructure fédérée <b>ouverte à l'ensemble de l'ESR</b></li>
@@ -800,11 +881,12 @@ layout: center
 # 6. Et maintenant ?
 
 1. 🔬 **Poursuivre la recherche** — création de 2 nouvelles équipes de recherche avec le **centre INRIA** (IA générative, reproductibilité & découvertes scientifiques) ; **un PEPR en cours d'écriture**
-2. 📈 **Étendre** l'expérimentation — doctorants, équipes, comités de lecture
-3. 📋 **Formaliser** les usages — charte, cadre d'usage
-4. ⚠️ **Comprendre et mitiger** l'ensemble des risques liés à l'agentique
-5. 🤝 **Mutualiser** à l'échelle nationale — CINES (GENCI), AMUE, DINUM
-6. 🎓 **Former** personnels et étudiants
+2. 📈 **Étendre** l'expérimentation de manière raisonnée — doctorants, équipes, services
+3. 🤝 **Mutualiser** les ressources à l'échelle nationale — CINES (GENCI), AMUE, DINUM
+4. 📋 **Formaliser** les usages — charte, cadre d'usage
+5. 🎓 **Former** personnels et étudiants (sur la technologie et son usage)
+6. ⚠️ **Comprendre et essayer de mitiger** l'ensemble des risques liés à l'agentique
+7. 🧩 **Réinventer notre système** — Course aux articles, aux citations, appel à projets, ...
 
 <div class="mt-8 text-xl font-bold">
 Merci — place à vos questions.
