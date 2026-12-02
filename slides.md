@@ -174,7 +174,7 @@ Notre réponse : <b>expérimenter</b> — de façon encadrée, sur des infrastru
 layout: default
 ---
 
-# 1. Rappel: le principe fondamental : la boîte noire
+# 1. Rappel: LLM = la boîte noire
 
 <div class="text-xl text-emerald-600 font-semibold mb-6">
   « Un LLM n'est ni un oracle, ni une base de données de faits : c'est un prédicteur statistique. »
@@ -204,6 +204,16 @@ layout: default
 
 </v-clicks>
 
+<v-click>
+<div class="absolute inset-x-8 top-24 bottom-8 z-30 rounded-2xl border-2 border-purple-500 bg-purple-50/95 dark:bg-purple-950/95 shadow-xl flex flex-col items-center justify-center text-center p-10 backdrop-blur">
+  <div class="text-3xl font-extrabold text-purple-600 dark:text-purple-300">⚠️ Ceci n'est pas une présentation sur l'IA</div>
+  <div class="text-xl text-gray-700 dark:text-gray-200 mt-5 font-medium">En réalité, c'est <span class="text-purple-600 dark:text-purple-300 font-bold">bien plus compliqué</span> que cela.</div>
+  <div class="text-sm text-gray-500 dark:text-gray-400 mt-4">
+  Et pourtant, dès qu'on veut que ce modèle raisonne, planifie, lise des images ou des sons, on quitte très vite la vision simpliste: <BR></BR> "<i><b>il prédit des tokens</b></i>". <BR></BR>La quantité de données, leur nature, la façon de les structurer, l'entraînement… chacun de ces aspects est un champ de recherche entier.  😵‍💫</div>
+</div>
+</v-click>
+
+
 ---
 layout: two-cols-header
 ---
@@ -222,6 +232,8 @@ Un couteau suisse protéiforme pour le traitement textuel :
   - Vers des formats structurés (Texte ↔ JSON, SQL, RegExp)
 - 💻 **Programmation assistée**
   - Écriture de boilerplate, détection de bugs, conversion de langages (Python ↔ OCaml)
+- 🛠️ **Génération de code**
+  - Création de scripts et programmes complets pour contourner ses propres limites
 
 </v-clicks>
 
@@ -232,9 +244,21 @@ Un couteau suisse protéiforme pour le traitement textuel :
     <i>« Bottes de 7 lieues si on comprend ce qu'on fait, déconnecteur de cerveau sinon. »</i>
   </p>
   <p class="text-xs text-gray-500 mt-2">
-    Le LLM produit du code ou des textes plausibles, jamais garantis formellement corrects sans validation humaine ou outillée.
+    Le LLM produit du code ou des textes plausibles, jamais garantis formellement corrects sans validation humaine ou <b>outillée</b>.
   </p>
 </div>
+
+<style>
+li {
+    font-size: 0.92em;
+  margin-bottom:0em;
+  margin-top:0em;
+  padding:0em;
+
+}
+</style>
+
+
 
 ---
 layout: two-cols-header
